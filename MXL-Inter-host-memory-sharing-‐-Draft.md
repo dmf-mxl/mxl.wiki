@@ -23,7 +23,8 @@ The current implementation of the MXL flow uses a publish/subscribe scheme. This
 
 Meanwhile the FlowWriter does it job, the FlowReaders will query grains with the GetGrain method. See schematize representation below.
 
-![image](https://github.com/user-attachments/assets/7d6a5dc4-acd7-4575-b774-665750a3409e)
+![publish-subscribe svg drawio](https://github.com/user-attachments/assets/ae2adb28-0920-448d-ae65-47842ef535c7)
+
 
 This memory model is possible in the case of intra-node memory sharing or intra-device memory sharing.
 
@@ -48,7 +49,8 @@ The workflow for the remote memory write scheme would be as follows:
    - addr = baseAddr + offset \* grainSize
 7. On the target side, the target can inspect completion of a specific grainIndex with TargetGetGrain (could blocking or non-blocking) or it can register a callback function which will be called when a new grain is available.
 
-![image](https://github.com/user-attachments/assets/0f84c214-d4ff-4c18-b3e6-936f3d8988c6)
+![point-to-point svg drawio](https://github.com/user-attachments/assets/30cb30ca-186e-48ed-aad6-8b2f1373f505)
+
 
 Our proposal introduces a new interface, referred to as the "fabrics" interface, which exposes both an initiator and a target object, along with the full set of semantics required to operate them.
 
@@ -126,7 +128,8 @@ In this method, the sender writes directly into the receiver's buffers using rem
 
 For the demo app, the 2nd method was prefered for simplicity. Below is a diagram of the demo app.
 
-![image](https://github.com/user-attachments/assets/7e776729-91a4-4b1a-b8b3-339b61e04a79)
+![demo-app svg drawio](https://github.com/user-attachments/assets/b67c924d-2422-4924-ad28-d524ff8ed49e)
+
 
 # Initial API Draft
 
