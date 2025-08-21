@@ -8,7 +8,7 @@ Developers of software media functions can use MXL so that their code can intero
 
 # What is the relationship between MXL and DMF?
 
-The DMF (Dynamic Media Facility) is an initiative of the EBU (European Broadcasting Union) to promote an interoperable software-based architecture for high-performance live media operations. DMF defines a layered reference architecture for infrastructure and media functions, which includes MXL. See https://tech.ebu.ch/groups/dmf for more information. 
+The DMF (Dynamic Media Facility) is an initiative of the EBU (European Broadcasting Union) to promote an interoperable software-based architecture for high-performance live media operations. DMF defines a layered reference architecture for infrastructure and media functions, where MXL adresses the requirement of its media exchange layer. See https://tech.ebu.ch/groups/dmf for more information. 
 
 # How does MXL work?
 
@@ -16,7 +16,7 @@ MXL uses shared memory to exchange live media. On the same host, a filesystem in
 
 # Who is contributing to MXL?
 
-Requirements have been provided by several media users, including those who contributed to the EBU DMF project, NABA members, and others who have contributed to industry workshops. Several well-known names in the broadcast industry have contributed code to the MXL SDK, and you can see details from the GitHub commit history.
+Requirements have been provided by several media users, including those who contributed to the EBU DMF project, NABA members, and others who have contributed to industry workshops. Several well-known organisations in the broadcast industry have contributed code to the MXL SDK, and you can see details from the GitHub commit history.
 
 # How is the MXL project managed?
 
@@ -24,7 +24,7 @@ The MXL project has been set up via the Linux Foundation: a nonprofit organizati
 
 A Technical Steering Committee (TSC) provides overall high-level project guidance, and a Requirements Council (RC) complements the TSC by representing user requirements. Contributors submit code to the project, and Maintainers approve code to be included into the project. 
 
-Both the TSC and RC “show their working in public” via Kanban boards on GitHub:  https://github.com/orgs/dmf-mxl/projects. This includes notes from regular meetings; if you are interested in joining a TSC meeting then please contact the chairs.
+Both the TSC and RC “show their working in public” via Kanban boards on GitHub:  https://github.com/orgs/dmf-mxl/projects. This includes notes from regular meetings.
 
 Details of the project’s charter and governance are provided in this folder: https://github.com/dmf-mxl/mxl/tree/main/GOVERNANCE
 
@@ -34,19 +34,21 @@ MXL is not a standard, it is a publicly available open source code project. This
 
 # When did MXL kick-off?
 
-Workshops were held in late 2024 and early 2025 to test industry appetite for the project, agree first requirements and establish a way forward. The  
+Workshops were held in late 2024 and early 2025 to test industry appetite for the project, agree on first requirements and establish a way forward. The open source project with an early release of the code was announce in [June 2025](https://tech.ebu.ch/news/2025/06/ebu-launches-open-source-mxl-sdk-for-software-based-media-exchange).
 
 # When will MXL v1.0 be published?
 
-(Writing in August 2025) Based on current progress we expect the first release version of the SDK in a few months.
+(Writing in August 2025) Based on current progress we expect the first release version of the SDK in a few months. As an open source project based on volunteer contribution, this is not possible to commit on hard dates.
 
 # How can I try MXL?
 
 The instructions at https://github.com/dmf-mxl/mxl/blob/main/docs/Building.md cover how to build the SDK (using a VSCode devcontainer or CMake) and then you can use Docker Compose or similar following the instructions at https://github.com/dmf-mxl/mxl/tree/main/examples to run some simple pipelines.
 
+There is also a third party [self-service hands-on tutorial](https://github.com/cbcrc/mxl-hands-on) available to get a first understanding of its functioning.
+
 # What platforms are supported?
 
-The main target is currently Linux on Intel hardware platforms, but macos (via Homebrew) and Raspberry Pi have also been tried successfully. **Do we want to mention platforms that the project is not formally supporting?** **well there is some text about macos in the building page. But we can see what the others think**
+The main target is currently Linux on Intel hardware platforms, but macos (via Homebrew) and Raspberry Pi have also been tried successfully. **Do we want to mention platforms that the project is not formally supporting?** **well there is some text about macos in the building page. But we can see what the others think****FP: good to mention if we disclaim this is not the focus of the current scope to maintain**
 
 # What licence(s) does MXL use?
 
@@ -71,6 +73,8 @@ MXL provides a consistent API and data model that allows the underlying transpor
 # How can I contribute to MXL?
 
 We welcome contributions! Ask questions and notify us of problems via the discussions and issues pages on GitHub. 
+
+To receive information and updates on the releases, meetings, announces, etc. "Join our group" on [text](https://tech.ebu.ch/dmf/mxl)
 
 See https://github.com/dmf-mxl/mxl/blob/main/CONTRIBUTING.md for more detail about open source licensing, commit sign-off and workflows.
 
