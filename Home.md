@@ -1,3 +1,3 @@
 Welcome to the mxl wiki!
 
-- [Frequently Asked Questions](faq)
+- [Frequently Asked Questions](Frequently-Asked-Questions)
