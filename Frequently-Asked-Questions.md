@@ -1,0 +1,80 @@
+# What is the Media eXchange Layer (MXL)?
+
+MXL is an open source SDK for the asynchronous exchange of live media between containerised software media functions, such as video/audio mixers/switchers, graphics renders, transcoders, video/audio processors, and monitoring tools.
+
+# Who is MXL aimed at?
+
+Developers of software media functions can use MXL so that their code can interoperate with other vendors. Users can require MXL support to help with interoperability between multiple vendors.
+
+# What is the relationship between MXL and DMF?
+
+The DMF (Dynamic Media Facility) is an initiative of the EBU (European Broadcasting Union) to promote an interoperable software-based architecture for high-performance live media operations. DMF defines a layered reference architecture for infrastructure and media functions, which includes MXL. See https://tech.ebu.ch/groups/dmf for more information. 
+
+# How does MXL work?
+
+MXL uses shared memory to exchange live media. On the same host, a filesystem in RAM is used. Between hosts, MXL will use remote memory access using fabric technologies and protocols such as RoCEv2.
+
+# Who is contributing to MXL?
+
+Requirements have been provided by several media users, including those who contributed to the EBU DMF project, NABA members, and others who have contributed to industry workshops. Several well-known names in the broadcast industry have contributed code to the MXL SDK, and you can see details from the GitHub commit history.
+
+# How is the MXL project managed?
+
+The MXL project has been set up via the Linux Foundation: a nonprofit organization that plays a central role in the development and promotion of open-source technologies, including the Linux operating system and many other critical software projects.
+
+A Technical Steering Committee (TSC) provides overall high-level project guidance, and a Requirements Council (RC) complements the TSC by representing user requirements. Contributors submit code to the project, and Maintainers approve code to be included into the project. 
+
+Both the TSC and RC “show their working in public” via Kanban boards on GitHub:  https://github.com/orgs/dmf-mxl/projects. This includes notes from regular meetings; if you are interested in joining a TSC meeting then please contact the chairs.
+
+Details of the project’s charter and governance are provided in this folder: https://github.com/dmf-mxl/mxl/tree/main/GOVERNANCE
+
+# Is MXL a published standard?
+
+MXL is not a standard, it is a publicly available open source code project. This strategy was agreed with users and vendors as a rapid and agile way of meeting requirements and to provide a common machine-readable code base. The open source SDK acts as a reference implementation that provides a straightforward way of achieving interoperability when compared with a human-readable text specification or standard. 
+
+# When did MXL kick-off?
+
+Workshops were held in late 2024 and early 2025 to test industry appetite for the project, agree first requirements and establish a way forward. The  
+
+# When will MXL v1.0 be published?
+
+(Writing in August 2025) Based on current progress we expect the first release version of the SDK in a few months.
+
+# How can I try MXL?
+
+The instructions at https://github.com/dmf-mxl/mxl/blob/main/docs/Building.md cover how to build the SDK (using a VSCode devcontainer or CMake) and then you can use Docker Compose or similar following the instructions at https://github.com/dmf-mxl/mxl/tree/main/examples to run some simple pipelines.
+
+# What platforms are supported?
+
+The main target is currently Linux on Intel hardware platforms, but macos (via Homebrew) and Raspberry Pi have also been tried successfully. **Do we want to mention platforms that the project is not formally supporting?** **well there is some text about macos in the building page. But we can see what the others think**
+
+# What licence(s) does MXL use?
+
+MXL is available under the Apache License Version 2.0. https://www.apache.org/licenses/LICENSE-2.0
+
+# Does MXL have to use containers?
+
+Software media functions do not have to be in containers to use MXL, however the Dynamic Media Facility encourages the containerisation of software media functions for enhanced media operations agility and security.
+
+# Can MXL be used between containers running on different hosts?
+
+MXL has not yet released capability to exchange live media between hosts, but it is on the roadmap.  **We should try to say more than this.**
+
+# How does MXL relate to the VSF Ground-Cloud-Cloud-Ground group?
+
+VSF’s GCCG group has drafted recommendations for interchange and timing of signals to-, from-, and within clouds. MXL’s scope is only the “within” part of this but is informed by VSF’s work and members of the GCCG team are active participants in the MXL project to ensure a consistent approach.
+
+# What approach is being taking to extensibility?
+
+MXL provides a consistent API and data model that allows the underlying transport to be abstracted, for example to use shared host memory, RoCE v2 or a cloud fabric protocol.
+
+# How can I contribute to MXL?
+
+We welcome contributions! Ask questions and notify us of problems via the discussions and issues pages on GitHub. 
+
+See https://github.com/dmf-mxl/mxl/blob/main/CONTRIBUTING.md for more detail about open source licensing, commit sign-off and workflows.
+
+# Are there any MXL events coming soon?
+
+There will be plenty of MXL and DMF activity at IBC 2025 in Amsterdam.  See [LINK] for more information.
+
