@@ -66,7 +66,7 @@ MXL has not yet released capability to exchange live media between hosts, but it
 
 VSF’s GCCG group has drafted recommendations for interchange and timing of signals to-, from-, and within clouds. MXL’s scope is only the “within” part of this but is informed by VSF’s work and members of the GCCG team are active participants in the MXL project to ensure a consistent approach.
 
-# What approach is being taking to extensibility?
+# What approach is being taken to ensure extensibility?
 
 MXL provides a consistent API and data model that allows the underlying transport to be abstracted, for example to use shared host memory, RoCE v2 or a cloud fabric protocol.
 
