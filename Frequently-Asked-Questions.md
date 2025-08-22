@@ -74,7 +74,7 @@ MXL provides a consistent API and data model that allows the underlying transpor
 
 We welcome contributions! Ask questions and notify us of problems via the discussions and issues pages on GitHub. 
 
-To receive information and updates on the releases, meetings, announces, etc. "Join our group" on [text](https://tech.ebu.ch/dmf/mxl)
+To receive information and updates on the releases, meetings, announces, etc, press the "Join our group" button on [this page](https://tech.ebu.ch/dmf/mxl).
 
 See https://github.com/dmf-mxl/mxl/blob/main/CONTRIBUTING.md for more detail about open source licensing, commit sign-off and workflows.
 
