@@ -1,8 +1,10 @@
 # What is the Media eXchange Layer (MXL)?
 
-MXL is an open source SDK for the asynchronous exchange of live media between containerised software media functions, such as video/audio mixers/switchers, graphics renders, transcoders, video/audio processors, and monitoring tools.
+The Media eXchange Layer (MXL) is a compute-first SDK that shares live uncompressed production video, audio, and metadata between multi-vendor software media functions running on commonly available IT hardware. Existing live media exchange protocols either require timing synchronisation accuracy beyond capabilities of most IT hardware, are often compressed, synchronous, high latency, packetised or proprietary.
 
-# 
+# What is meant by "compute-first"? How is this different?
+
+MXL makes use of, and prioritises datacenter and IT technologies over traditional hardware concepts. Shared memory and fabrics technology are used instead of trying to replicate SDI delivery by packetising and sending/receiving RTP packets aligned to the nanosecond. Basically this is the first time we are freeing ourselves from the constraints of interoperation with SDI gateways, etc.
 
 # Who is MXL aimed at?
 
