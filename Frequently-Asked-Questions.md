@@ -1,10 +1,12 @@
-# What is the Media eXchange Layer (MXL)?
+# Why is MXL needed?
 
 The Media eXchange Layer (MXL) is a compute-first SDK that shares live uncompressed production video, audio, and metadata between multi-vendor software media functions running on commonly available IT hardware. Existing live media exchange protocols either require timing synchronisation accuracy beyond capabilities of most IT hardware, are often compressed, synchronous, high latency, packetised or proprietary.
 
+Users are expecting to move their real-time media operations onto a software-first and cloud-fit architecture (see question on DMF below), and there isn't currently a suitable interoperable way of exchanging media for such environments.
+
 # What is meant by "compute-first"? How is this different?
 
-MXL makes use of, and prioritises datacenter and IT technologies over traditional hardware concepts. Shared memory and fabrics technology are used instead of trying to replicate SDI delivery by packetising and sending/receiving RTP packets aligned to the nanosecond. Basically this is the first time we are freeing ourselves from the constraints of interoperation with SDI gateways, etc.
+MXL makes use of, and prioritises, datacenter and IT technologies over traditional hardware concepts. Shared memory and fabrics technology are used instead of trying to replicate SDI delivery by packetising and sending/receiving RTP packets aligned to the nanosecond. Basically this is the first time we are freeing ourselves from the constraints of interoperation with SDI gateways, etc.
 
 # Who is MXL aimed at?
 
@@ -52,7 +54,7 @@ There is also a third party [self-service hands-on tutorial](https://github.com/
 
 # What platforms are supported?
 
-The main target is currently Linux on Intel hardware platforms, but macos (via Homebrew) and Raspberry Pi have also been tried successfully. **Do we want to mention platforms that the project is not formally supporting?** **well there is some text about macos in the building page. But we can see what the others think****FP: good to mention if we disclaim this is not the focus of the current scope to maintain**
+The main target is currently Linux on Intel hardware platforms, with some additional notes provided about building on macos.
 
 # What licence(s) does MXL use?
 
@@ -64,7 +66,7 @@ Software media functions do not have to be in containers to use MXL, however the
 
 # Can MXL be used between containers running on different hosts?
 
-MXL has not yet released capability to exchange live media between hosts, but it is on the roadmap.  **We should try to say more than this.**
+MXL has not yet released capability to exchange live media between hosts, but it is on the roadmap.
 
 # How does MXL relate to the VSF Ground-Cloud-Cloud-Ground group?
 
