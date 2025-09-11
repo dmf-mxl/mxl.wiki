@@ -40,7 +40,7 @@ MXL is not a standard, it is a publicly available open source code project. This
 
 # When did MXL kick-off?
 
-Workshops were held in late 2024 and early 2025 to test industry appetite for the project, agree on first requirements and establish a way forward. The open source project with an early release of the code was announce in [June 2025](https://tech.ebu.ch/news/2025/06/ebu-launches-open-source-mxl-sdk-for-software-based-media-exchange).
+Workshops were held in late 2024 and early 2025 to test industry appetite for the project, agree on first requirements and establish a way forward. The open source project with an early release of the code was announced in [June 2025](https://tech.ebu.ch/news/2025/06/ebu-launches-open-source-mxl-sdk-for-software-based-media-exchange).
 
 # When will MXL v1.0 be published?
 
