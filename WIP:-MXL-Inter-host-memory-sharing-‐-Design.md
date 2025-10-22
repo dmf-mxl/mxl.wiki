@@ -42,18 +42,8 @@ There are some cases where the hardware does not support Remote Write. One examp
 
 # 4. Communication establishment (connected and connection-less)
 
-To accommodate all intended transfer types, we need to support two scenarios: direct transfers to media buffers and transfers to bounce buffers. This design consideration leads to two possible approaches.
-
-## 4.1 Auto-Negotiation Approach
-
-In the auto-negotiation approach, the target and initiator exchange capability information (supported transfer types, maximum message sizes, etc.) to determine transfer parameters. However, this approach prevents memory registration prior to completing negotiation, since we cannot predict whether bounce buffers will be needed (required for audio flows or send/recv operations). Consequently, virtual addresses and remote keys required for Remote Write cannot be transmitted via TargetInfo; instead, the target and initiator must exchange this information through in-band communication. Since this information is sensitive and requires encryption, this approach introduces OpenSSL as a dependency.
-
-*Advantages*: If transfers between initiator and target are feasible, the auto-negotiation protocol should identify a working solution.
-
-*Disadvantages*: There's no guarantee the selected configuration matches user intent. Additionally, the OpenSSL dependency is required to encrypt the in-band exchange of remote keys.
-
-## 4.2 User-Supplied Parameters Approach
-In the user-supplied parameters approach, users explicitly specify the transfer parameters between target and initiator. Required parameters include (but are not limited to):
+## 4.1 Connection parameters
+To establish a connection between two endpoints, certain capabilities and parameters need to be exchanged. Some of these can be queried from the library, other ones can be taken from the flow information.
 
 |Type|Acquisition|Exchanged with peer|Comment|
 |-|-|-|-|
@@ -65,13 +55,7 @@ In the user-supplied parameters approach, users explicitly specify the transfer 
 | Alpha channel presence | User-supplied | No | (necessitates two remote writes for partial grains) |
 | Audio parameters | User-supplied | No | Channel countSample per channelBytes per sample (sampleWordSize) |
 
-Based on these parameters, both target and initiator self-configure accordingly.
-
-Advantages: This approach delivers exactly what's requested and aligns with both the NMOS model (where devices expose capabilities and controllers define parameter subsets based on capability intersections) and the libfabric philosophy (explicit requests yield predictable results).
-
-Disadvantages: This approach requires more configuration effort than auto-negotiation.
-
-Based on the pros and cons, we think that the user-supplied parameters approach is the one that would work better in the long term, because you get predictability which is critical to the broadcast environment.
+## 4.2 Connection parameters
 
 ## 4.3 TargetInfo
 
