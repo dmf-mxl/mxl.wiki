@@ -1,4 +1,4 @@
-This page is a collection of awesome resources, references, and tools related to MXL.
+This page is a collection of awesome resources, references, and tools related to MXL*.
 
 * **MXL Tutorial**  
   Guided hands-on tutorial exploring MXL SDK [https://github.com/cbcrc/mxl-hands-on/blob/main/README.md](https://github.com/cbcrc/mxl-hands-on/blob/main/README.md)
